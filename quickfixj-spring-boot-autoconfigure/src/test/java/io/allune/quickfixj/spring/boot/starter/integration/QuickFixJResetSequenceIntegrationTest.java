@@ -206,14 +206,17 @@ public class QuickFixJResetSequenceIntegrationTest {
 			return new Log() {
 				@Override
 				public void clear() {
+					// No-op.
 				}
 
 				@Override
 				public void onIncoming(String message) {
+					// No-op.
 				}
 
 				@Override
 				public void onOutgoing(String message) {
+					// No-op.
 				}
 
 				@Override
@@ -230,6 +233,7 @@ public class QuickFixJResetSequenceIntegrationTest {
 
 				@Override
 				public void onErrorEvent(String message) {
+					// No-op.
 				}
 			};
 		}
